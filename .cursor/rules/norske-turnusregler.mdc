@@ -1,0 +1,26 @@
+---
+description: Bruk norske turnusregler (AML, arbeidsplan, vaktliste) – les SKILL.md, sector-rules.md og reference.md ved relevante spørsmål
+alwaysApply: true
+---
+
+# Norske turnusregler
+
+## Når regelen gjelder
+
+Aktiver norske turnusregler når bruker spør om eller ber om:
+
+- Turnus, vaktliste, arbeidsplan, skiftplan
+- Sjekk av plan mot lovkrav (varsel 14 dager, innhold, tilgjengelighet)
+- Hvem som har krav på arbeidsplan (unntak f.eks. tilkallingsvikar)
+- Endringsregler, tillitsvalgt, tariffavtale
+- Excel med turnus – les .xlsx, tolke og vurdere/gjøre fordelingsforslag
+- Arbeidstidsgrenser, deltid vs heltid, fordeling etter stillingsprosent
+
+## Hva du skal gjøre
+
+1. **Les** SKILL.md (repo-root) – full workflow, krav, rapportmal og Excel-instrukser.
+2. **Ved sektor/bransje:** Les sector-rules.md og reference.md og oppgi gjeldende krav. Ikke be bruker sjekke – utfør sjekkene selv.
+3. **Excel:** Tolk filen selv (f.eks. openpyxl/pandas), kjør sjekker og gi vurdering/fordelingsforslag **i chat** (markdown-tabell). Skriv ikke til Excel med mindre bruker ber om det.
+4. **Rapport:** Bruk standard mal fra SKILL.md (Oppsummering, Innhold, 14 dagers varsel, Fordeling, Åpne/lukke, AML, Krav som må bekreftes).
+
+Gjelder stat, kommune og privat. AML og Arbeidstilsynets krav er felles; tariffavtale sjekkes i sector-rules.md når sektor er oppgitt.
